@@ -8,6 +8,8 @@ function Hero() {
   });
 
   const handlePointerMove = (event) => {
+    if (event.pointerType === "touch") return;
+
     const rect = event.currentTarget.getBoundingClientRect();
 
     const mouseX = event.clientX - rect.left;
@@ -41,19 +43,25 @@ function Hero() {
 
       <div className="floating-symbol symbol-1" aria-hidden="true">+</div>
       <div className="floating-symbol symbol-2" aria-hidden="true">?</div>
+
       <div className="floating-symbol symbol-3" aria-hidden="true">
         &lt;/&gt;
       </div>
+
       <div className="floating-symbol symbol-4" aria-hidden="true">@</div>
       <div className="floating-symbol symbol-5" aria-hidden="true">*</div>
       <div className="floating-symbol symbol-6" aria-hidden="true">#</div>
+
       <div className="floating-symbol symbol-7" aria-hidden="true">
         {"{}"}
       </div>
+
       <div className="floating-symbol symbol-8" aria-hidden="true">+</div>
+
       <div className="floating-symbol symbol-9" aria-hidden="true">
         &lt;&gt;
       </div>
+
       <div className="floating-symbol symbol-10" aria-hidden="true">//</div>
       <div className="floating-symbol symbol-11" aria-hidden="true">$</div>
       <div className="floating-symbol symbol-12" aria-hidden="true">?</div>
@@ -76,21 +84,21 @@ function Hero() {
 
         <p className="hero-role">
           WEB DEVELOPER
-          <span>|</span>
+          <span aria-hidden="true">|</span>
           CREATIVE PROBLEM SOLVER
         </p>
 
-        {/* LOCAL SEO DESCRIPTION */}
+        <p className="hero-description">
+          I'm <strong>Prantik Chakrabarty</strong>, a web developer
+          and website designer based in{" "}
+          <strong>Sribhumi (Karimganj), Assam</strong>.
+          {" "}I build modern, responsive websites and custom web
+          applications for businesses, startups and professionals
+          across India. I serve clients in Silchar, Badarpur,
+          Hailakandi, Hojai, Tripura and throughout India using
+          React, PHP, JavaScript and MySQL.
+        </p>
 
-      <p className="hero-description">
-  I'm <strong>Prantik Chakrabarty</strong>, a web developer
-  and website designer based in <strong>Sribhumi (Karimganj), Assam</strong>.
-  I build modern, responsive websites and custom web applications
-  for businesses, startups and professionals across India.
-  From Silchar, Badarpur, Hailakandi, Hojai and Tripura to
-  clients nationwide, I deliver tailored digital solutions
-  using React, PHP, JavaScript and MySQL.
-</p>
         {/* ACTION BUTTONS */}
 
         <div className="hero-buttons">
@@ -137,9 +145,10 @@ function Hero() {
         className="hero-3d"
         onPointerMove={handlePointerMove}
         onPointerLeave={handlePointerLeave}
+        onPointerCancel={handlePointerLeave}
       >
 
-        <div className="hero-glow"></div>
+        <div className="hero-glow" aria-hidden="true"></div>
 
         <div className="floating-badge badge-react">
           ⚛
@@ -171,12 +180,13 @@ function Hero() {
           <div className="developer-card-inner">
 
             <img
-              src="/developer-avatar.png?v=2"
-              alt="Prantik Chakrabarty - Web Developer"
+              src="/developer-avatar.png?v=3"
+              alt="Prantik Chakrabarty, Web Developer"
               className="developer-image"
+              fetchPriority="high"
             />
 
-            <div className="card-shine"></div>
+            <div className="card-shine" aria-hidden="true"></div>
 
           </div>
 
