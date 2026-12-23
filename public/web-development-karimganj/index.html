@@ -8,10 +8,8 @@
 
   <meta
     name="description"
-    content="Prantik Chakrabarty is a web developer based in Sribhumi (Karimganj), Assam, offering website design and custom web development across India."
+    content="Prantik Chakrabarty is a web developer based in Sribhumi (Karimganj), Assam, providing website design and custom web development across India."
   >
-
-  <meta name="robots" content="index, follow">
 
   <link
     rel="canonical"
@@ -20,32 +18,18 @@
 
   <link rel="icon" type="image/png" href="/favicon.png">
 
-  <meta property="og:type" content="website">
-  <meta property="og:title" content="Web Developer | Dev with Prantik">
-  <meta
-    property="og:description"
-    content="Website design and custom web development from Sribhumi, Assam, for clients across India."
-  >
-  <meta
-    property="og:url"
-    content="https://prantik.online/web-development-karimganj/"
-  >
-
   <style>
     * {
       box-sizing: border-box;
     }
 
     :root {
-      --paper: #f0ede5;
-      --ink: #191c28;
-      --pink: #f52691;
-      --blue: #079fdf;
-      --yellow: #ffcf00;
-      --purple: #84239b;
-      --dark: #303039;
-      --muted: #343846;
-      --grid: rgba(38, 40, 48, 0.085);
+      --background: #f8fafc;
+      --white: #ffffff;
+      --text: #172033;
+      --muted: #526075;
+      --primary: #2563eb;
+      --border: #e2e8f0;
     }
 
     html {
@@ -54,524 +38,327 @@
 
     body {
       margin: 0;
-      color: var(--ink);
-      font: 16px/1.7 Arial, Helvetica, sans-serif;
-      background-color: var(--paper);
-      background-image:
-        linear-gradient(var(--grid) 1px, transparent 1px),
-        linear-gradient(90deg, var(--grid) 1px, transparent 1px);
-      background-size: 50px 50px;
+      font-family: Arial, Helvetica, sans-serif;
+      background: var(--background);
+      color: var(--text);
+      line-height: 1.7;
+    }
+
+    .container {
+      width: min(1100px, 90%);
+      margin: 0 auto;
     }
 
     a {
       color: inherit;
-      text-underline-offset: 4px;
+      text-decoration: none;
     }
 
     a:focus-visible {
-      outline: 3px solid var(--blue);
-      outline-offset: 5px;
+      outline: 3px solid var(--primary);
+      outline-offset: 4px;
     }
 
-    .container {
-      width: min(90%, 1600px);
-      margin: 0 auto;
-    }
-
-    /* NAVIGATION */
+    /* Navigation */
 
     header {
-      background: var(--dark);
-      color: white;
+      background: var(--white);
+      border-bottom: 1px solid var(--border);
     }
 
-    .nav {
+    nav {
       display: flex;
       align-items: center;
       justify-content: space-between;
-      gap: 20px;
-      min-height: 90px;
-      padding: 15px 0;
+      flex-wrap: wrap;
+      gap: 18px;
+      padding: 18px 0;
     }
 
     .brand {
-      font-size: 28px;
-      font-weight: 900;
-      text-decoration: none;
-      white-space: nowrap;
+      font-size: 23px;
+      font-weight: 800;
+      letter-spacing: -1px;
     }
 
     .brand span {
-      color: var(--blue);
+      color: var(--primary);
     }
 
     .nav-links {
       display: flex;
       align-items: center;
       flex-wrap: wrap;
-      gap: clamp(15px, 2vw, 35px);
+      gap: 24px;
     }
 
     .nav-links a {
-      color: #dddce3;
       font-size: 15px;
-      font-weight: 700;
-      text-decoration: none;
+      font-weight: 600;
+      color: var(--muted);
     }
 
     .nav-links a:hover {
-      color: #ff69b4;
+      color: var(--primary);
     }
 
-    /* BUTTONS */
+    /* Buttons */
 
     .button {
       display: inline-block;
-      padding: 15px 24px;
-      border: 2px solid var(--ink);
-      color: var(--ink);
-      background: var(--pink);
-      font-weight: 800;
-      text-decoration: none;
-      box-shadow: 5px 5px 0 var(--purple);
-      transition: transform .18s ease, box-shadow .18s ease;
+      background: var(--primary);
+      color: var(--white);
+      padding: 12px 22px;
+      border-radius: 8px;
+      font-weight: 700;
+      transition: background 0.2s ease;
     }
 
     .button:hover {
-      transform: translate(-2px, -2px);
-      box-shadow: 7px 7px 0 var(--purple);
+      background: #1d4ed8;
     }
 
-    .secondary {
-      background: white;
-      box-shadow: 4px 4px 0 #aaa7ad;
+    .button-outline {
+      background: var(--white);
+      border: 1px solid var(--border);
+      color: var(--text);
     }
 
-    .nav-button {
-      border-radius: 8px;
-      box-shadow: none;
-      border-color: var(--pink);
-      color: white;
+    .button-outline:hover {
+      background: #eef2ff;
     }
 
-    /* HERO */
+    /* Hero */
 
     .hero {
-      position: relative;
-      overflow: hidden;
-      padding: clamp(55px, 5vw, 100px) 0;
+      padding: 80px 0;
     }
 
     .hero-grid {
       display: grid;
-      grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+      grid-template-columns: 1.5fr 1fr;
       align-items: center;
-      gap: clamp(35px, 5vw, 100px);
-    }
-
-    .hero-content {
-      position: relative;
-      z-index: 1;
+      gap: 48px;
     }
 
     .eyebrow {
-      margin: 0 0 18px;
-      color: #cc1973;
-      font-size: 16px;
-      font-weight: 900;
-      letter-spacing: 4px;
+      font-size: 14px;
+      font-weight: 700;
+      color: var(--primary);
+      letter-spacing: 1px;
       text-transform: uppercase;
-    }
-
-    h1, h2, h3 {
-      line-height: 1.12;
     }
 
     h1 {
-      margin: 0;
-      font-family: Impact, "Arial Black", Arial, sans-serif;
-      font-size: clamp(40px, 5.7vw, 112px);
-      font-weight: 900;
+      font-size: clamp(36px, 5vw, 62px);
+      line-height: 1.12;
       letter-spacing: -2px;
-      text-transform: uppercase;
+      margin: 16px 0 20px;
     }
 
-    .hero-name {
-      display: block;
-      color: var(--blue);
-      text-shadow: 2px 5px 0 #0867a3;
+    h1 span {
+      color: var(--primary);
     }
 
-    .hero-role {
-      margin: 24px 0 0;
-      font-size: clamp(15px, 1.2vw, 22px);
-      font-weight: 900;
-      letter-spacing: 1px;
-      text-transform: uppercase;
+    .description {
+      color: var(--muted);
+      font-size: 18px;
+      max-width: 650px;
     }
 
-    .hero-role span {
-      color: var(--pink);
-      margin: 0 5px;
-    }
-
-    .hero-description {
-      max-width: 740px;
-      margin: 20px 0 28px;
-      color: #252936;
-      font-size: clamp(17px, 1.15vw, 22px);
-      font-weight: 600;
-      line-height: 1.75;
-    }
-
-    .hero-description strong {
-      color: var(--ink);
-      font-weight: 800;
-    }
-
-    .actions, .tags {
+    .actions {
       display: flex;
       flex-wrap: wrap;
-      align-items: center;
-      gap: 16px;
+      gap: 12px;
+      margin-top: 26px;
     }
 
-    .tags {
-      margin-top: 28px;
+    /* Profile */
+
+    .profile {
+      background: var(--white);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      overflow: hidden;
+      padding: 20px;
+      text-align: center;
+    }
+
+    .profile img {
+      display: block;
+      width: 100%;
+      aspect-ratio: 4 / 4.5;
+      object-fit: contain;
+      background: #f1f5f9;
+      border-radius: 12px;
+    }
+
+    .profile h2 {
+      font-size: 24px;
+      margin: 18px 0 0;
+    }
+
+    .profile p {
+      color: var(--muted);
+      margin: 4px 0;
+    }
+
+    /* Sections */
+
+    section {
+      scroll-margin-top: 20px;
+    }
+
+    .section {
+      padding: 52px 0;
+      border-top: 1px solid var(--border);
+    }
+
+    .section h2 {
+      font-size: clamp(28px, 3vw, 38px);
+      letter-spacing: -1px;
+      margin: 0 0 12px;
+      line-height: 1.25;
+    }
+
+    .section-intro {
+      color: var(--muted);
+      margin-bottom: 26px;
+    }
+
+    /* Skills */
+
+    .skills {
+      display: flex;
+      flex-wrap: wrap;
       gap: 12px;
     }
 
-    .tag {
-      padding: 7px 13px;
-      border: 2px solid currentColor;
-      background: white;
-      font-size: 13px;
-      font-weight: 900;
-      letter-spacing: 1px;
-      box-shadow: 3px 3px 0 #191c2833;
-    }
-
-    .tag-pink { color: #c51a71; }
-    .tag-blue { color: #007dad; }
-    .tag-yellow { color: #8b7100; }
-
-    /* PORTRAIT */
-
-    .portrait-art {
-      position: relative;
-      width: 100%;
-      max-width: 710px;
-      margin: 0 auto;
-      padding: 20px 26px;
-    }
-
-    .portrait-frame {
-      overflow: hidden;
-      border: 3px solid var(--pink);
-      border-radius: 22px;
-      background: var(--paper);
-      box-shadow:
-        -10px -10px 0 var(--yellow),
-        10px 10px 0 var(--blue);
-    }
-
-    .portrait-frame img {
-      display: block;
-      width: 100%;
-      height: auto;
-      aspect-ratio: 4 / 5;
-      object-fit: cover;
-      object-position: center top;
-    }
-
-    .portrait-badge {
-      position: absolute;
-      z-index: 2;
-      padding: 12px 18px;
-      background: white;
-      border: 2px solid currentColor;
-      border-radius: 9px;
+    .skill {
+      padding: 9px 17px;
+      background: var(--white);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      font-weight: 600;
       font-size: 15px;
-      font-weight: 800;
-      box-shadow: 4px 4px 0 #191c2833;
     }
 
-    .react-badge {
-      top: 14%;
-      left: 0;
-      color: #007da9;
-    }
-
-    .js-badge {
-      top: 32%;
-      right: 0;
-      color: #846500;
-      transform: rotate(-3deg);
-    }
-
-    .node-badge {
-      bottom: 20%;
-      left: 0;
-      color: #497c13;
-    }
-
-    .portrait-label {
-      position: absolute;
-      right: 0;
-      bottom: 8%;
-      padding: 15px 20px;
-      background: var(--pink);
-      color: white;
-      font-weight: 900;
-      line-height: 1.2;
-      letter-spacing: 1px;
-      transform: rotate(3deg);
-      box-shadow: 5px 5px 0 var(--purple);
-    }
-
-    /* CONTENT SECTIONS */
-
-    section {
-      padding: clamp(42px, 5vw, 80px) 0;
-      border-top: 2px solid #191c2826;
-    }
-
-    .section-label {
-      margin: 0 0 10px;
-      color: #b81965;
-      font-size: 14px;
-      font-weight: 900;
-      letter-spacing: 2px;
-      text-transform: uppercase;
-    }
-
-    h2 {
-      margin: 0 0 24px;
-      font-family: Impact, "Arial Black", Arial, sans-serif;
-      font-size: clamp(32px, 3.8vw, 64px);
-      text-transform: uppercase;
-      letter-spacing: -1px;
-    }
-
-    h3 {
-      font-size: 22px;
-      margin: 14px 0;
-    }
-
-    p {
-      color: var(--muted);
-    }
-
-    /* SERVICE CARDS */
+    /* Services */
 
     .services-grid {
       display: grid;
       grid-template-columns: repeat(3, minmax(0, 1fr));
-      gap: 24px;
-      margin-top: 30px;
+      gap: 18px;
     }
 
     .card {
-      --accent: var(--pink);
-      padding: 25px;
-      background: #fffdf7;
-      border: 2px solid var(--ink);
-      box-shadow: 5px 5px 0 var(--accent);
+      background: var(--white);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 24px;
     }
 
-    .card:nth-child(3n + 2) {
-      --accent: var(--blue);
-    }
-
-    .card:nth-child(3n + 3) {
-      --accent: var(--yellow);
-    }
-
-    .card-number {
-      display: inline-block;
-      padding: 4px 10px;
-      border: 2px solid var(--ink);
-      background: var(--accent);
-      font: bold 16px Consolas, monospace;
+    .card h3 {
+      font-size: 19px;
+      margin: 0 0 8px;
     }
 
     .card p {
-      margin-bottom: 0;
+      color: var(--muted);
+      font-size: 15px;
+      margin: 0;
     }
 
-    /* PROCESS */
+    /* Locations */
 
-    .process {
-      display: grid;
-      gap: 16px;
-      padding: 0;
-      list-style: none;
-      counter-reset: steps;
-    }
-
-    .process li {
-      display: flex;
-      align-items: flex-start;
-      gap: 18px;
-      padding: 18px;
-      background: #fffdf7;
-      border-bottom: 2px solid #191c2833;
-    }
-
-    .process li::before {
-      counter-increment: steps;
-      content: counter(steps, decimal-leading-zero);
-      padding: 6px 10px;
-      background: var(--yellow);
-      border: 2px solid var(--ink);
-      font: bold 16px Consolas, monospace;
-    }
-
-    /* SERVICE AREAS */
-
-    .areas {
+    .locations {
       display: flex;
       flex-wrap: wrap;
-      gap: 14px;
-      margin: 24px 0;
-      padding: 0;
-      list-style: none;
+      gap: 10px;
     }
 
-    .area {
-      padding: 10px 16px;
-      background: white;
-      border: 2px solid var(--ink);
-      box-shadow: 3px 3px 0 var(--blue);
-      font-weight: 800;
+    .location {
+      padding: 8px 15px;
+      background: #eaf1ff;
+      color: #1e40af;
+      border-radius: 8px;
+      font-weight: 600;
+      font-size: 14px;
     }
 
-    .area:nth-child(3n + 2) {
-      box-shadow: 3px 3px 0 var(--pink);
-    }
-
-    .area:nth-child(3n + 3) {
-      box-shadow: 3px 3px 0 var(--yellow);
-    }
-
-    /* CONTACT */
+    /* Contact */
 
     .contact-box {
-      padding: clamp(25px, 4vw, 60px);
-      background: var(--dark);
-      color: white;
-      border: 3px solid var(--ink);
-      box-shadow: 8px 8px 0 var(--pink);
+      background: var(--text);
+      color: var(--white);
+      padding: 34px;
+      border-radius: 16px;
     }
 
     .contact-box p {
-      color: #e1dfe8;
+      color: #cbd5e1;
     }
 
-    .contact-box .section-label {
-      color: #ff79bb;
+    .contact-box h2 {
+      margin-top: 0;
     }
 
     .contact-box .email {
       display: inline-block;
-      margin-top: 20px;
-      color: #80d6ff;
+      margin-top: 16px;
+      color: #bfdbfe;
       overflow-wrap: anywhere;
     }
 
     footer {
-      background: var(--dark);
-      color: white;
       padding: 24px 0;
-      border-top: 3px solid var(--blue);
+      border-top: 1px solid var(--border);
+      color: var(--muted);
+      text-align: center;
+      font-size: 14px;
     }
 
-    .footer-content {
-      display: flex;
-      justify-content: space-between;
-      flex-wrap: wrap;
-      gap: 12px;
-    }
-
-    /* TABLET */
-
-    @media (max-width: 1100px) {
-      .nav-links {
-        gap: 14px;
-      }
-
-      .services-grid {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-      }
-    }
-
-    /* MOBILE */
+    /* Mobile */
 
     @media (max-width: 800px) {
-      .nav {
-        flex-wrap: wrap;
-        min-height: 68px;
-      }
-
-      .nav-links {
-        order: 3;
-        width: 100%;
-      }
-
-      .brand {
-        font-size: 23px;
-      }
-
-      .nav-button {
-        padding: 9px 14px;
-        font-size: 14px;
-      }
-
       .hero-grid {
         grid-template-columns: 1fr;
-        gap: 30px;
+        gap: 28px;
       }
 
       .hero {
-        padding: 40px 0;
+        padding: 45px 0;
       }
 
-      h1 {
-        font-size: clamp(38px, 9vw, 74px);
-        letter-spacing: -1px;
+      .profile {
+        max-width: 400px;
       }
 
-      .portrait-art {
-        max-width: 440px;
+      .services-grid {
+        grid-template-columns: repeat(2, 1fr);
       }
 
-      .portrait-badge {
-        padding: 8px 12px;
-        font-size: 12px;
-      }
-
-      .portrait-label {
-        padding: 10px 12px;
-        font-size: 12px;
+      .nav-links {
+        gap: 15px;
       }
     }
 
-    @media (max-width: 600px) {
+    @media (max-width: 520px) {
       .services-grid {
         grid-template-columns: 1fr;
+      }
+
+      .section {
+        padding: 35px 0;
+      }
+
+      .contact-box {
+        padding: 24px;
       }
 
       .actions .button {
         width: 100%;
         text-align: center;
-      }
-
-      .hero-description {
-        font-size: 17px;
-      }
-
-      .nav-links a {
-        font-size: 13px;
       }
     }
 
@@ -580,8 +367,8 @@
         scroll-behavior: auto;
       }
 
-      * {
-        transition: none !important;
+      .button {
+        transition: none;
       }
     }
   </style>
@@ -589,26 +376,22 @@
 
 <body>
 
-  <!-- NAVIGATION -->
-
   <header>
-    <nav class="container nav" aria-label="Main navigation">
+    <nav class="container" aria-label="Main navigation">
 
       <a class="brand" href="/">
         <span>&lt;</span>Prantik<span>&gt;</span>
       </a>
 
       <div class="nav-links">
-        <a href="/">Home</a>
-        <a href="/#about">About</a>
-        <a href="/#skills">Skills</a>
+        <a href="#home">Home</a>
+        <a href="#skills">Skills</a>
         <a href="#services">Services</a>
-        <a href="#process">Process</a>
-        <a href="#areas">Service Areas</a>
+        <a href="#areas">Locations</a>
       </div>
 
-      <a class="button nav-button" href="#contact">
-        Let's Talk →
+      <a class="button" href="#contact">
+        Contact Me
       </a>
 
     </nav>
@@ -618,146 +401,140 @@
 
     <!-- HERO -->
 
-    <div class="hero">
+    <section id="home" class="hero">
       <div class="container hero-grid">
 
-        <div class="hero-content">
+        <div>
 
           <p class="eyebrow">
-            HEY, I'M
+            Web Developer &amp; Designer
           </p>
 
           <h1>
-            PRANTIK
-            <span class="hero-name">CHAKRABARTY</span>
+            Prantik
+            <span>Chakrabarty</span>
           </h1>
 
-          <p class="hero-role">
-            WEB DEVELOPER
-            <span>|</span>
-            CREATIVE PROBLEM SOLVER
-          </p>
-
-          <p class="hero-description">
-            I'm <strong>Prantik Chakrabarty</strong>, a web developer
-            and website designer based in
+          <p class="description">
+            I'm a web developer and website designer based in
             <strong>Sribhumi (Karimganj), Assam</strong>.
-            I build modern, responsive websites and custom web
-            applications for businesses, startups and professionals
-            across India. I serve clients in Silchar, Badarpur,
-            Hailakandi, Hojai, Tripura and throughout India using
-            React, PHP, JavaScript and MySQL.
+            I build responsive websites and custom web applications
+            for businesses, startups and professionals across India.
           </p>
 
           <div class="actions">
 
             <a class="button" href="#contact">
-              Let's Work Together →
+              Contact Me
             </a>
 
-            <a class="button secondary" href="#services">
-              Explore Services
+            <a class="button button-outline" href="#skills">
+              My Skills
             </a>
 
-          </div>
-
-          <div class="tags">
-            <span class="tag tag-pink">&lt;/&gt; CODE</span>
-            <span class="tag tag-blue">WEB</span>
-            <span class="tag tag-yellow">CREATIVE</span>
           </div>
 
         </div>
 
-        <!-- YOUR PORTRAIT -->
+        <div class="profile">
 
-        <div class="portrait-art">
+          <img
+            src="/developer-avatar.png?v=2"
+            alt="Prantik Chakrabarty"
+          >
 
-          <div class="portrait-frame">
+          <h2>Prantik Chakrabarty</h2>
 
-            <img
-              src="/developer-avatar.png?v=2"
-              alt="Prantik Chakrabarty, Web Developer"
-            >
+          <p>Web Developer</p>
 
-          </div>
-
-          <span class="portrait-badge react-badge">
-            ⚛ React
-          </span>
-
-          <span class="portrait-badge js-badge">
-            JS JavaScript
-          </span>
-
-          <span class="portrait-badge node-badge">
-            ◆ Node.js
-          </span>
-
-          <div class="portrait-label">
-            &lt;/&gt; WEB<br>
-            DEVELOPER
-          </div>
+          <p>Sribhumi, Assam</p>
 
         </div>
 
       </div>
-    </div>
+    </section>
+
+    <!-- SKILLS -->
+
+    <section id="skills" class="section">
+      <div class="container">
+
+        <h2>My Skills</h2>
+
+        <p class="section-intro">
+          Technologies I use to design and develop websites.
+        </p>
+
+        <div class="skills">
+          <span class="skill">HTML5</span>
+          <span class="skill">CSS3</span>
+          <span class="skill">JavaScript</span>
+          <span class="skill">React</span>
+          <span class="skill">Vite</span>
+          <span class="skill">PHP</span>
+          <span class="skill">MySQL</span>
+          <span class="skill">Node.js</span>
+          <span class="skill">Git</span>
+          <span class="skill">GitHub</span>
+        </div>
+
+      </div>
+    </section>
 
     <!-- SERVICES -->
 
-    <section id="services">
+    <section id="services" class="section">
       <div class="container">
 
-        <p class="section-label">
-          01 / What I Do
-        </p>
+        <h2>My Services</h2>
 
-        <h2>Development Services</h2>
+        <p class="section-intro">
+          Website solutions for businesses and professionals.
+        </p>
 
         <div class="services-grid">
 
           <article class="card">
-            <span class="card-number">01</span>
+            <h3>Website Design</h3>
+            <p>
+              Modern, responsive website designs for mobile
+              and desktop.
+            </p>
+          </article>
+
+          <article class="card">
+            <h3>Web Development</h3>
+            <p>
+              Custom business websites built around your
+              requirements.
+            </p>
+          </article>
+
+          <article class="card">
             <h3>Business Websites</h3>
             <p>
-              Professional websites for businesses, shops and
-              startups, with responsive layouts and clear
-              contact options.
+              Websites for shops, companies, clinics,
+              hospitals and service providers.
             </p>
           </article>
 
           <article class="card">
-            <span class="card-number">02</span>
-            <h3>Clinic &amp; Hospital Websites</h3>
-            <p>
-              Websites that help patients find services,
-              visiting hours, directions and appointment
-              enquiry options.
-            </p>
-          </article>
-
-          <article class="card">
-            <span class="card-number">03</span>
             <h3>Custom Web Applications</h3>
             <p>
               Client portals, admin dashboards and
-              database-driven applications tailored
-              to your business requirements.
+              database-driven applications.
             </p>
           </article>
 
           <article class="card">
-            <span class="card-number">04</span>
             <h3>Portfolio Websites</h3>
             <p>
-              Personal websites for professionals and freelancers
-              to showcase their skills and projects.
+              Personal websites to showcase your skills,
+              projects and professional experience.
             </p>
           </article>
 
           <article class="card">
-            <span class="card-number">05</span>
             <h3>Website Maintenance</h3>
             <p>
               Website updates, bug fixes, hosting support
@@ -765,124 +542,31 @@
             </p>
           </article>
 
-          <article class="card">
-            <span class="card-number">06</span>
-            <h3>UI &amp; UX Design</h3>
-            <p>
-              Thoughtful interfaces with clear navigation
-              and responsive layouts for every screen.
-            </p>
-          </article>
-
         </div>
 
       </div>
     </section>
 
-    <!-- PROCESS -->
+    <!-- LOCATIONS -->
 
-    <section id="process">
+    <section id="areas" class="section">
       <div class="container">
 
-        <p class="section-label">
-          02 / Workflow
+        <h2>Service Areas</h2>
+
+        <p class="section-intro">
+          Based in Sribhumi (Karimganj), Assam, I work
+          with clients across India.
         </p>
 
-        <h2>How We Work Together</h2>
-
-        <ol class="process">
-
-          <li>
-            <div>
-              <strong>Discuss Requirements</strong><br>
-              Share your business goals and the features
-              your website needs.
-            </div>
-          </li>
-
-          <li>
-            <div>
-              <strong>Plan the Website</strong><br>
-              Agree on the pages, design direction
-              and project scope.
-            </div>
-          </li>
-
-          <li>
-            <div>
-              <strong>Design &amp; Develop</strong><br>
-              I build your website and integrate
-              the agreed features.
-            </div>
-          </li>
-
-          <li>
-            <div>
-              <strong>Test &amp; Launch</strong><br>
-              Review the website on mobile and desktop
-              before publishing.
-            </div>
-          </li>
-
-        </ol>
-
-      </div>
-    </section>
-
-    <!-- TECHNOLOGIES -->
-
-    <section id="technology">
-      <div class="container">
-
-        <p class="section-label">
-          03 / Technology
-        </p>
-
-        <h2>My Tech Stack</h2>
-
-        <p>
-          I select technologies according to your
-          project's features and maintenance needs.
-        </p>
-
-        <div class="tags">
-          <span class="tag tag-blue">REACT</span>
-          <span class="tag tag-pink">JAVASCRIPT</span>
-          <span class="tag tag-yellow">PHP</span>
-          <span class="tag tag-blue">MYSQL</span>
-          <span class="tag tag-pink">VITE</span>
-          <span class="tag tag-yellow">HTML &amp; CSS</span>
-        </div>
-
-      </div>
-    </section>
-
-    <!-- SERVICE AREAS -->
-
-    <section id="areas">
-      <div class="container">
-
-        <p class="section-label">
-          04 / Service Areas
-        </p>
-
-        <h2>Serving Clients Across India</h2>
-
-        <p>
-          Based in <strong>Sribhumi (Karimganj), Assam</strong>,
-          I provide website design and development services
-          to clients throughout India, including the
-          following regions.
-        </p>
-
-        <div class="areas">
-          <span class="area">Sribhumi (Karimganj)</span>
-          <span class="area">Silchar</span>
-          <span class="area">Badarpur</span>
-          <span class="area">Hailakandi</span>
-          <span class="area">Hojai</span>
-          <span class="area">Tripura</span>
-          <span class="area">All India</span>
+        <div class="locations">
+          <span class="location">Sribhumi (Karimganj)</span>
+          <span class="location">Silchar</span>
+          <span class="location">Badarpur</span>
+          <span class="location">Hailakandi</span>
+          <span class="location">Hojai</span>
+          <span class="location">Tripura</span>
+          <span class="location">All India</span>
         </div>
 
       </div>
@@ -890,32 +574,31 @@
 
     <!-- CONTACT -->
 
-    <section id="contact">
+    <section id="contact" class="section">
       <div class="container">
 
         <div class="contact-box">
 
-          <p class="section-label">
-            05 / Contact
-          </p>
-
-          <h2>Let's Build Your Website</h2>
+          <h2>Contact Me</h2>
 
           <p>
-            Tell me about your business, your location
-            and the website you want to build.
+            Have a website project in mind?
+            Email me with your requirements.
           </p>
 
           <a
             class="button"
             href="mailto:contact@prantik.online?subject=Website%20Project%20Enquiry"
           >
-            Email Me →
+            Email Me
           </a>
 
           <br>
 
-          <a class="email" href="mailto:contact@prantik.online">
+          <a
+            class="email"
+            href="mailto:contact@prantik.online"
+          >
             contact@prantik.online
           </a>
 
@@ -926,12 +609,9 @@
 
   </main>
 
-  <!-- FOOTER -->
-
   <footer>
-    <div class="container footer-content">
-      <span>© Dev with Prantik</span>
-      <a href="/">Visit Portfolio →</a>
+    <div class="container">
+      © Dev with Prantik
     </div>
   </footer>
 
