@@ -1777,3 +1777,12 @@
     transition: none;
   }
 }
+.hero-description {
+  color: #252936;
+  font-family: inherit;
+  font-size: clamp(17px, 1.15vw, 21px);
+  font-weight: 600;
+  line-height: 1.75;
+  letter-spacing: 0.1px;
+  max-width: 680px;
+}

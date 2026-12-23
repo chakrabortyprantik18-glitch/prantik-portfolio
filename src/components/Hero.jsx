@@ -82,14 +82,15 @@ function Hero() {
 
         {/* LOCAL SEO DESCRIPTION */}
 
-        <p className="hero-description">
-          I'm a web developer and website designer serving
-          Karimganj (Sribhumi), Silchar, Badarpur, Hailakandi,
-          Hojai and Tripura. I build modern websites and custom
-          web applications using React, PHP, JavaScript
-          and MySQL.
-        </p>
-
+      <p className="hero-description">
+  I'm <strong>Prantik Chakrabarty</strong>, a web developer
+  and website designer based in <strong>Sribhumi (Karimganj), Assam</strong>.
+  I build modern, responsive websites and custom web applications
+  for businesses, startups and professionals across India.
+  From Silchar, Badarpur, Hailakandi, Hojai and Tripura to
+  clients nationwide, I deliver tailored digital solutions
+  using React, PHP, JavaScript and MySQL.
+</p>
         {/* ACTION BUTTONS */}
 
         <div className="hero-buttons">
