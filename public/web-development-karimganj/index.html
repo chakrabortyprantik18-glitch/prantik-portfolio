@@ -4,13 +4,11 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
 
-  <!-- GOOGLE SEO -->
-
-  <title>Web Developer in Sribhumi (Karimganj), Assam | Dev with Prantik</title>
+  <title>Web Developer in Sribhumi (Karimganj) | Dev with Prantik</title>
 
   <meta
     name="description"
-    content="Prantik Chakrabarty is a web developer based in Sribhumi (Karimganj), Assam. I design websites and build custom web applications for clients across India."
+    content="Prantik Chakrabarty is a web developer based in Sribhumi (Karimganj), Assam, offering website design and custom web development across India."
   >
 
   <meta name="robots" content="index, follow">
@@ -22,64 +20,47 @@
 
   <link rel="icon" type="image/png" href="/favicon.png">
 
-  <!-- SOCIAL MEDIA SEO -->
-
   <meta property="og:type" content="website">
-  <meta property="og:site_name" content="Dev with Prantik">
-
-  <meta
-    property="og:title"
-    content="Web Developer in Sribhumi (Karimganj) | Dev with Prantik"
-  >
-
+  <meta property="og:title" content="Web Developer | Dev with Prantik">
   <meta
     property="og:description"
-    content="Based in Sribhumi, Assam, I design websites and build custom web applications for businesses across India."
+    content="Website design and custom web development from Sribhumi, Assam, for clients across India."
   >
-
   <meta
     property="og:url"
     content="https://prantik.online/web-development-karimganj/"
   >
 
   <style>
-
-    /* =========================================
-       GLOBAL STYLES
-    ========================================= */
-
     * {
       box-sizing: border-box;
     }
 
     :root {
-      --paper: #f3f0e7;
+      --paper: #f0ede5;
       --ink: #191c28;
       --pink: #f52691;
       --blue: #079fdf;
       --yellow: #ffcf00;
+      --purple: #84239b;
       --dark: #303039;
-      --line: rgba(38, 40, 48, 0.085);
+      --muted: #343846;
+      --grid: rgba(38, 40, 48, 0.085);
+    }
 
-      --grid:
-        linear-gradient(
-          var(--line) 1px,
-          transparent 1px
-        ),
-        linear-gradient(
-          90deg,
-          var(--line) 1px,
-          transparent 1px
-        );
+    html {
+      scroll-behavior: smooth;
     }
 
     body {
       margin: 0;
       color: var(--ink);
-      font: 16px/1.65 Arial, Helvetica, sans-serif;
+      font: 16px/1.7 Arial, Helvetica, sans-serif;
       background-color: var(--paper);
-      background-image: var(--grid);
-      background-size: 48px 48px;
+      background-image:
+        linear-gradient(var(--grid) 1px, transparent 1px),
+        linear-gradient(90deg, var(--grid) 1px, transparent 1px);
+      background-size: 50px 50px;
     }
 
     a {
@@ -93,145 +74,154 @@
     }
 
     .container {
-      width: min(90%, 1440px);
-      margin: auto;
+      width: min(90%, 1600px);
+      margin: 0 auto;
     }
 
-    .nav,
-    .links,
-    .actions,
-    .tags,
-    .areas,
-    .foot {
-      display: flex;
-      align-items: center;
-      flex-wrap: wrap;
-      gap: 16px;
-    }
+    /* NAVIGATION */
 
-    /* =========================================
-       NAVBAR
-    ========================================= */
-
-    header,
-    footer {
+    header {
       background: var(--dark);
       color: white;
     }
 
-    header {
-      border-bottom: 3px solid var(--pink);
-    }
-
-    .nav,
-    .foot {
-      justify-content: space-between;
-    }
-
     .nav {
-      min-height: 84px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+      min-height: 90px;
       padding: 15px 0;
     }
 
-    .nav a,
-    .button {
-      font-weight: 800;
-      text-decoration: none;
-    }
-
     .brand {
-      font: 900 26px "Arial Black", Arial, sans-serif;
+      font-size: 28px;
+      font-weight: 900;
+      text-decoration: none;
+      white-space: nowrap;
     }
 
     .brand span {
-      color: #21b9ff;
+      color: var(--blue);
     }
 
-    .links {
-      gap: 28px;
-      color: #eeeaf1;
+    .nav-links {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: clamp(15px, 2vw, 35px);
+    }
+
+    .nav-links a {
+      color: #dddce3;
       font-size: 15px;
+      font-weight: 700;
+      text-decoration: none;
     }
 
-    .links a:hover {
-      color: #ff80bf;
+    .nav-links a:hover {
+      color: #ff69b4;
     }
 
-    /* =========================================
-       BUTTONS
-    ========================================= */
+    /* BUTTONS */
 
     .button {
       display: inline-block;
-      padding: 13px 22px;
-      background: var(--pink);
-      color: var(--ink);
+      padding: 15px 24px;
       border: 2px solid var(--ink);
-      box-shadow: 5px 5px #84239b;
+      color: var(--ink);
+      background: var(--pink);
+      font-weight: 800;
+      text-decoration: none;
+      box-shadow: 5px 5px 0 var(--purple);
+      transition: transform .18s ease, box-shadow .18s ease;
     }
 
     .button:hover {
       transform: translate(-2px, -2px);
+      box-shadow: 7px 7px 0 var(--purple);
     }
 
     .secondary {
       background: white;
-      box-shadow: 4px 4px #aaa7ad;
+      box-shadow: 4px 4px 0 #aaa7ad;
     }
 
-    /* =========================================
-       HERO SECTION
-    ========================================= */
+    .nav-button {
+      border-radius: 8px;
+      box-shadow: none;
+      border-color: var(--pink);
+      color: white;
+    }
+
+    /* HERO */
 
     .hero {
+      position: relative;
+      overflow: hidden;
+      padding: clamp(55px, 5vw, 100px) 0;
+    }
+
+    .hero-grid {
       display: grid;
-      grid-template-columns: 1.1fr 0.9fr;
+      grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
       align-items: center;
-      gap: 6%;
-      padding: clamp(55px, 7vw, 110px) 0;
+      gap: clamp(35px, 5vw, 100px);
     }
 
-    .hero > * {
-      min-width: 0;
+    .hero-content {
+      position: relative;
+      z-index: 1;
     }
 
-    .label {
-      color: #b81965;
-      margin: 0 0 12px;
-      font-size: 14px;
+    .eyebrow {
+      margin: 0 0 18px;
+      color: #cc1973;
+      font-size: 16px;
       font-weight: 900;
-      letter-spacing: 2px;
+      letter-spacing: 4px;
       text-transform: uppercase;
     }
 
-    h1,
-    h2,
-    .art-title {
-      font-family: Impact, "Arial Black", Arial, sans-serif;
-      font-weight: 900;
-      line-height: 1.05;
-      text-transform: uppercase;
-      margin: 0 0 24px;
-      letter-spacing: -0.035em;
+    h1, h2, h3 {
+      line-height: 1.12;
     }
 
     h1 {
-      font-size: clamp(38px, 5vw, 80px);
+      margin: 0;
+      font-family: Impact, "Arial Black", Arial, sans-serif;
+      font-size: clamp(40px, 5.7vw, 112px);
+      font-weight: 900;
+      letter-spacing: -2px;
+      text-transform: uppercase;
     }
 
-    h1 span {
+    .hero-name {
       display: block;
       color: var(--blue);
-      text-shadow: 2px 4px #0867a3;
+      text-shadow: 2px 5px 0 #0867a3;
+    }
+
+    .hero-role {
+      margin: 24px 0 0;
+      font-size: clamp(15px, 1.2vw, 22px);
+      font-weight: 900;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+    }
+
+    .hero-role span {
+      color: var(--pink);
+      margin: 0 5px;
     }
 
     .hero-description {
+      max-width: 740px;
+      margin: 20px 0 28px;
       color: #252936;
-      font-size: clamp(17px, 1.3vw, 21px);
+      font-size: clamp(17px, 1.15vw, 22px);
       font-weight: 600;
       line-height: 1.75;
-      max-width: 670px;
-      margin: 20px 0 28px;
     }
 
     .hero-description strong {
@@ -239,623 +229,562 @@
       font-weight: 800;
     }
 
-    /* =========================================
-       RETRO TAGS
-    ========================================= */
+    .actions, .tags {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 16px;
+    }
 
     .tags {
       margin-top: 28px;
       gap: 12px;
     }
 
-    .tags span {
-      padding: 6px 12px;
-      border: 2px solid;
+    .tag {
+      padding: 7px 13px;
+      border: 2px solid currentColor;
       background: white;
-      font-size: 12px;
+      font-size: 13px;
       font-weight: 900;
       letter-spacing: 1px;
-      box-shadow: 3px 3px rgba(25, 28, 40, 0.18);
+      box-shadow: 3px 3px 0 #191c2833;
     }
 
-    .tags span:nth-child(3n+1) {
-      color: #bc1767;
-    }
+    .tag-pink { color: #c51a71; }
+    .tag-blue { color: #007dad; }
+    .tag-yellow { color: #8b7100; }
 
-    .tags span:nth-child(3n+2) {
-      color: #006e9c;
-    }
+    /* PORTRAIT */
 
-    .tags span:nth-child(3n) {
-      color: #806300;
-      border-color: #d3a400;
-    }
-
-    /* =========================================
-       RETRO BROWSER ILLUSTRATION
-    ========================================= */
-
-    .art {
+    .portrait-art {
       position: relative;
-      padding: 24px 12px;
+      width: 100%;
+      max-width: 710px;
+      margin: 0 auto;
+      padding: 20px 26px;
     }
 
-    .browser {
+    .portrait-frame {
       overflow: hidden;
       border: 3px solid var(--pink);
-      border-radius: 18px;
-
+      border-radius: 22px;
+      background: var(--paper);
       box-shadow:
-        -9px -9px var(--yellow),
-        10px 10px var(--blue);
-
-      background-color: #fffcf4;
-      background-image: var(--grid);
-      background-size: 25px 25px;
+        -10px -10px 0 var(--yellow),
+        10px 10px 0 var(--blue);
     }
 
-    .bar {
-      background: var(--dark);
-      color: white;
-      padding: 15px 18px;
-      font: 14px monospace;
-      border-bottom: 3px solid var(--pink);
-    }
-
-    .bar::before {
-      content: "";
-      display: inline-block;
-      width: 12px;
-      height: 12px;
-      margin-right: 58px;
-      border-radius: 50%;
-      background: var(--pink);
-
-      box-shadow:
-        20px 0 var(--yellow),
-        40px 0 var(--blue);
-    }
-
-    .screen {
-      padding: clamp(24px, 3.5vw, 56px);
-      position: relative;
-    }
-
-    .code {
-      font: 900 clamp(62px, 7vw, 112px)/1 Consolas, monospace;
-      color: var(--pink);
-      text-shadow: 4px 4px var(--yellow);
-    }
-
-    .art-title {
-      margin: 20px 0;
-      font-size: clamp(26px, 3vw, 48px);
-    }
-
-    .lines {
-      width: 90%;
-      height: 9px;
-      background: #d4d0c8;
-      margin-bottom: 42px;
-    }
-
-    .lines::before,
-    .lines::after {
-      content: "";
+    .portrait-frame img {
       display: block;
-      position: relative;
-      top: 17px;
-      width: 78%;
-      height: 9px;
-      background: #d4d0c8;
+      width: 100%;
+      height: auto;
+      aspect-ratio: 4 / 5;
+      object-fit: cover;
+      object-position: center top;
     }
 
-    .lines::after {
-      top: 25px;
-      width: 48%;
-      background: var(--blue);
+    .portrait-badge {
+      position: absolute;
+      z-index: 2;
+      padding: 12px 18px;
+      background: white;
+      border: 2px solid currentColor;
+      border-radius: 9px;
+      font-size: 15px;
+      font-weight: 800;
+      box-shadow: 4px 4px 0 #191c2833;
     }
 
-    .sticker {
+    .react-badge {
+      top: 14%;
+      left: 0;
+      color: #007da9;
+    }
+
+    .js-badge {
+      top: 32%;
+      right: 0;
+      color: #846500;
+      transform: rotate(-3deg);
+    }
+
+    .node-badge {
+      bottom: 20%;
+      left: 0;
+      color: #497c13;
+    }
+
+    .portrait-label {
       position: absolute;
       right: 0;
-      bottom: 0;
-      padding: 10px 16px;
+      bottom: 8%;
+      padding: 15px 20px;
       background: var(--pink);
+      color: white;
       font-weight: 900;
+      line-height: 1.2;
       letter-spacing: 1px;
-      box-shadow: 4px 4px #84239b;
       transform: rotate(3deg);
+      box-shadow: 5px 5px 0 var(--purple);
     }
 
-    /* =========================================
-       SECTIONS
-    ========================================= */
+    /* CONTENT SECTIONS */
 
     section {
       padding: clamp(42px, 5vw, 80px) 0;
       border-top: 2px solid #191c2826;
     }
 
+    .section-label {
+      margin: 0 0 10px;
+      color: #b81965;
+      font-size: 14px;
+      font-weight: 900;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+    }
+
     h2 {
-      font-size: clamp(32px, 3.8vw, 60px);
+      margin: 0 0 24px;
+      font-family: Impact, "Arial Black", Arial, sans-serif;
+      font-size: clamp(32px, 3.8vw, 64px);
+      text-transform: uppercase;
+      letter-spacing: -1px;
     }
 
     h3 {
       font-size: 22px;
-      line-height: 1.25;
-      margin: 16px 0 10px;
+      margin: 14px 0;
     }
 
-    /* =========================================
-       SERVICES
-    ========================================= */
+    p {
+      color: var(--muted);
+    }
 
-    .grid {
+    /* SERVICE CARDS */
+
+    .services-grid {
       display: grid;
-      grid-template-columns: repeat(3, 1fr);
+      grid-template-columns: repeat(3, minmax(0, 1fr));
       gap: 24px;
+      margin-top: 30px;
     }
 
-    .grid article,
-    .areas li {
+    .card {
       --accent: var(--pink);
+      padding: 25px;
       background: #fffdf7;
       border: 2px solid var(--ink);
-      box-shadow: 5px 5px var(--accent);
-      padding: 24px;
+      box-shadow: 5px 5px 0 var(--accent);
     }
 
-    .grid article:nth-child(3n+2),
-    .areas li:nth-child(3n+2) {
+    .card:nth-child(3n + 2) {
       --accent: var(--blue);
     }
 
-    .grid article:nth-child(3n),
-    .areas li:nth-child(3n) {
+    .card:nth-child(3n + 3) {
       --accent: var(--yellow);
     }
 
-    article p {
-      margin: 0;
-      color: #373b49;
-    }
-
-    article b,
-    .process li::before {
+    .card-number {
       display: inline-block;
-      background: var(--accent, var(--yellow));
-      padding: 6px 10px;
+      padding: 4px 10px;
       border: 2px solid var(--ink);
-      font: bold 16px monospace;
+      background: var(--accent);
+      font: bold 16px Consolas, monospace;
     }
 
-    /* =========================================
-       DEVELOPMENT PROCESS
-    ========================================= */
-
-    .process,
-    .areas {
-      list-style: none;
-      padding: 0;
-      margin: 26px 0 0;
+    .card p {
+      margin-bottom: 0;
     }
+
+    /* PROCESS */
 
     .process {
-      counter-reset: step;
       display: grid;
-      gap: 14px;
+      gap: 16px;
+      padding: 0;
+      list-style: none;
+      counter-reset: steps;
     }
 
     .process li {
       display: flex;
-      gap: 18px;
       align-items: flex-start;
-      background: #fffdf7df;
+      gap: 18px;
       padding: 18px;
+      background: #fffdf7;
       border-bottom: 2px solid #191c2833;
     }
 
     .process li::before {
-      counter-increment: step;
-      content: counter(step, decimal-leading-zero);
+      counter-increment: steps;
+      content: counter(steps, decimal-leading-zero);
+      padding: 6px 10px;
+      background: var(--yellow);
+      border: 2px solid var(--ink);
+      font: bold 16px Consolas, monospace;
     }
 
-    /* =========================================
-       SERVICE AREAS
-    ========================================= */
+    /* SERVICE AREAS */
 
-    .areas li {
-      padding: 9px 16px;
-      font-weight: 700;
+    .areas {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+      margin: 24px 0;
+      padding: 0;
+      list-style: none;
     }
 
-    .text-link {
-      color: #00698f;
-      font-weight: bold;
+    .area {
+      padding: 10px 16px;
+      background: white;
+      border: 2px solid var(--ink);
+      box-shadow: 3px 3px 0 var(--blue);
+      font-weight: 800;
     }
 
-    /* =========================================
-       CONTACT
-    ========================================= */
+    .area:nth-child(3n + 2) {
+      box-shadow: 3px 3px 0 var(--pink);
+    }
 
-    .contact {
+    .area:nth-child(3n + 3) {
+      box-shadow: 3px 3px 0 var(--yellow);
+    }
+
+    /* CONTACT */
+
+    .contact-box {
+      padding: clamp(25px, 4vw, 60px);
       background: var(--dark);
       color: white;
-      padding: clamp(24px, 4vw, 60px);
       border: 3px solid var(--ink);
-      box-shadow: 8px 8px var(--pink);
+      box-shadow: 8px 8px 0 var(--pink);
     }
 
-    .contact .label {
-      color: #ff86c2;
+    .contact-box p {
+      color: #e1dfe8;
     }
 
-    .contact .text-link {
-      color: #92dcff;
+    .contact-box .section-label {
+      color: #ff79bb;
+    }
+
+    .contact-box .email {
+      display: inline-block;
+      margin-top: 20px;
+      color: #80d6ff;
       overflow-wrap: anywhere;
     }
 
-    .contact .actions {
-      margin-top: 24px;
-      gap: 26px;
-    }
-
     footer {
+      background: var(--dark);
+      color: white;
       padding: 24px 0;
       border-top: 3px solid var(--blue);
     }
 
-    /* =========================================
-       TABLET RESPONSIVE
-    ========================================= */
-
-    @media (max-width: 1000px) {
-
-      .grid {
-        grid-template-columns: repeat(2, 1fr);
-      }
-
-      .links {
-        gap: 15px;
-      }
-
+    .footer-content {
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 12px;
     }
 
-    /* =========================================
-       MOBILE RESPONSIVE
-    ========================================= */
+    /* TABLET */
+
+    @media (max-width: 1100px) {
+      .nav-links {
+        gap: 14px;
+      }
+
+      .services-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+    }
+
+    /* MOBILE */
 
     @media (max-width: 800px) {
-
       .nav {
+        flex-wrap: wrap;
         min-height: 68px;
       }
 
-      .brand {
-        font-size: 22px;
+      .nav-links {
+        order: 3;
+        width: 100%;
       }
 
-      .nav .button {
-        padding: 8px 12px;
+      .brand {
+        font-size: 23px;
+      }
+
+      .nav-button {
+        padding: 9px 14px;
         font-size: 14px;
       }
 
-      .links {
-        order: 3;
-        width: 100%;
-        justify-content: space-between;
-        gap: 10px;
+      .hero-grid {
+        grid-template-columns: 1fr;
+        gap: 30px;
       }
 
       .hero {
-        grid-template-columns: 1fr;
-        gap: 28px;
-        padding: 44px 0;
+        padding: 40px 0;
       }
 
       h1 {
-        font-size: clamp(32px, 9.6vw, 68px);
+        font-size: clamp(38px, 9vw, 74px);
+        letter-spacing: -1px;
       }
 
-      .art {
-        width: min(100%, 480px);
-        margin: auto;
+      .portrait-art {
+        max-width: 440px;
       }
 
+      .portrait-badge {
+        padding: 8px 12px;
+        font-size: 12px;
+      }
+
+      .portrait-label {
+        padding: 10px 12px;
+        font-size: 12px;
+      }
     }
 
     @media (max-width: 600px) {
-
-      .grid {
+      .services-grid {
         grid-template-columns: 1fr;
       }
 
-      .links {
-        font-size: 13px;
-      }
-
-      .button {
-        padding: 12px 16px;
-      }
-
-      .hero .button {
+      .actions .button {
         width: 100%;
         text-align: center;
       }
 
-      h1 span {
-        text-shadow: 1px 2px #0867a3;
+      .hero-description {
+        font-size: 17px;
       }
 
-      .process li {
-        gap: 12px;
-        padding: 14px;
+      .nav-links a {
+        font-size: 13px;
       }
-
-      .contact .actions {
-        flex-direction: column;
-        align-items: flex-start;
-      }
-
     }
 
-    @media (prefers-reduced-motion: no-preference) {
-
+    @media (prefers-reduced-motion: reduce) {
       html {
-        scroll-behavior: smooth;
+        scroll-behavior: auto;
       }
 
-      .button {
-        transition: transform 0.18s ease;
+      * {
+        transition: none !important;
       }
-
     }
-
   </style>
 </head>
 
 <body>
 
-  <!-- =========================================
-       NAVIGATION
-  ========================================= -->
+  <!-- NAVIGATION -->
 
   <header>
-
     <nav class="container nav" aria-label="Main navigation">
 
       <a class="brand" href="/">
         <span>&lt;</span>Prantik<span>&gt;</span>
       </a>
 
-      <div class="links">
-
+      <div class="nav-links">
         <a href="/">Home</a>
-
+        <a href="/#about">About</a>
+        <a href="/#skills">Skills</a>
         <a href="#services">Services</a>
-
         <a href="#process">Process</a>
-
         <a href="#areas">Service Areas</a>
-
       </div>
 
-      <a
-        class="button"
-        href="mailto:contact@prantik.online"
-      >
+      <a class="button nav-button" href="#contact">
         Let's Talk →
       </a>
 
     </nav>
-
   </header>
 
   <main>
 
-    <!-- =========================================
-         HERO SECTION
-    ========================================= -->
+    <!-- HERO -->
 
-    <div class="container hero">
+    <div class="hero">
+      <div class="container hero-grid">
 
-      <div>
+        <div class="hero-content">
 
-        <p class="label">
-          Web Design &amp; Development
-        </p>
+          <p class="eyebrow">
+            HEY, I'M
+          </p>
 
-        <h1>
-          Web Developer
-          <span>in Sribhumi</span>
-        </h1>
+          <h1>
+            PRANTIK
+            <span class="hero-name">CHAKRABARTY</span>
+          </h1>
 
-        <p class="hero-description">
-          I'm <strong>Prantik Chakrabarty</strong>,
-          a web developer and website designer based in
-          <strong>Sribhumi (Karimganj), Assam</strong>.
-          I build responsive websites and custom web
-          applications for businesses, startups and
-          professionals <strong>across India</strong>.
-        </p>
+          <p class="hero-role">
+            WEB DEVELOPER
+            <span>|</span>
+            CREATIVE PROBLEM SOLVER
+          </p>
 
-        <div class="actions">
+          <p class="hero-description">
+            I'm <strong>Prantik Chakrabarty</strong>, a web developer
+            and website designer based in
+            <strong>Sribhumi (Karimganj), Assam</strong>.
+            I build modern, responsive websites and custom web
+            applications for businesses, startups and professionals
+            across India. I serve clients in Silchar, Badarpur,
+            Hailakandi, Hojai, Tripura and throughout India using
+            React, PHP, JavaScript and MySQL.
+          </p>
 
-          <a
-            class="button"
-            href="mailto:contact@prantik.online?subject=Website%20Project%20Enquiry"
-          >
-            Discuss Your Project →
-          </a>
+          <div class="actions">
 
-          <a
-            class="button secondary"
-            href="#services"
-          >
-            Explore Services
-          </a>
+            <a class="button" href="#contact">
+              Let's Work Together →
+            </a>
 
-        </div>
+            <a class="button secondary" href="#services">
+              Explore Services
+            </a>
 
-        <div class="tags">
-
-          <span>&lt;/&gt; CODE</span>
-
-          <span>WEB</span>
-
-          <span>CREATIVE</span>
-
-        </div>
-
-      </div>
-
-      <!-- RETRO BROWSER WINDOW -->
-
-      <div class="art" aria-hidden="true">
-
-        <div class="browser">
-
-          <div class="bar">
-            prantik.online
           </div>
 
-          <div class="screen">
-
-            <div class="code">
-              &lt;/&gt;
-            </div>
-
-            <div class="art-title">
-              Web Development
-            </div>
-
-            <div class="lines"></div>
-
+          <div class="tags">
+            <span class="tag tag-pink">&lt;/&gt; CODE</span>
+            <span class="tag tag-blue">WEB</span>
+            <span class="tag tag-yellow">CREATIVE</span>
           </div>
 
         </div>
 
-        <div class="sticker">
-          DEV WITH PRANTIK
+        <!-- YOUR PORTRAIT -->
+
+        <div class="portrait-art">
+
+          <div class="portrait-frame">
+
+            <img
+              src="/developer-avatar.png?v=2"
+              alt="Prantik Chakrabarty, Web Developer"
+            >
+
+          </div>
+
+          <span class="portrait-badge react-badge">
+            ⚛ React
+          </span>
+
+          <span class="portrait-badge js-badge">
+            JS JavaScript
+          </span>
+
+          <span class="portrait-badge node-badge">
+            ◆ Node.js
+          </span>
+
+          <div class="portrait-label">
+            &lt;/&gt; WEB<br>
+            DEVELOPER
+          </div>
+
         </div>
 
       </div>
-
     </div>
 
-    <!-- =========================================
-         SERVICES
-    ========================================= -->
+    <!-- SERVICES -->
 
     <section id="services">
-
       <div class="container">
 
-        <p class="label">
+        <p class="section-label">
           01 / What I Do
         </p>
 
         <h2>Development Services</h2>
 
-        <div class="grid">
+        <div class="services-grid">
 
-          <article>
-
-            <b>01</b>
-
+          <article class="card">
+            <span class="card-number">01</span>
             <h3>Business Websites</h3>
-
             <p>
-              Show customers what you offer, where to find
-              you and how to request a quote from their phone.
+              Professional websites for businesses, shops and
+              startups, with responsive layouts and clear
+              contact options.
             </p>
-
           </article>
 
-          <article>
-
-            <b>02</b>
-
+          <article class="card">
+            <span class="card-number">02</span>
             <h3>Clinic &amp; Hospital Websites</h3>
-
             <p>
-              Help patients check visiting hours, find
-              directions and enquire about appointments.
+              Websites that help patients find services,
+              visiting hours, directions and appointment
+              enquiry options.
             </p>
-
           </article>
 
-          <article>
-
-            <b>03</b>
-
+          <article class="card">
+            <span class="card-number">03</span>
             <h3>Custom Web Applications</h3>
-
             <p>
-              Give clients a portal to track projects or
-              build a dashboard for your team to manage
-              daily work.
+              Client portals, admin dashboards and
+              database-driven applications tailored
+              to your business requirements.
             </p>
-
           </article>
 
-          <article>
-
-            <b>04</b>
-
+          <article class="card">
+            <span class="card-number">04</span>
             <h3>Portfolio Websites</h3>
-
             <p>
-              Showcase your best projects, explain your
-              role and make it easy for potential clients
-              to reach you.
+              Personal websites for professionals and freelancers
+              to showcase their skills and projects.
             </p>
-
           </article>
 
-          <article>
-
-            <b>05</b>
-
+          <article class="card">
+            <span class="card-number">05</span>
             <h3>Website Maintenance</h3>
-
             <p>
-              Keep your existing site up to date with
-              content changes, bug fixes, hosting support
-              and speed improvements.
+              Website updates, bug fixes, hosting support
+              and performance improvements.
             </p>
-
           </article>
 
-          <article>
-
-            <b>06</b>
-
+          <article class="card">
+            <span class="card-number">06</span>
             <h3>UI &amp; UX Design</h3>
-
             <p>
-              Make menus, forms and booking steps easier
-              to use on phones, tablets and desktops.
+              Thoughtful interfaces with clear navigation
+              and responsive layouts for every screen.
             </p>
-
           </article>
 
         </div>
 
       </div>
-
     </section>
 
-    <!-- =========================================
-         DEVELOPMENT PROCESS
-    ========================================= -->
+    <!-- PROCESS -->
 
     <section id="process">
-
       <div class="container">
 
-        <p class="label">
+        <p class="section-label">
           02 / Workflow
         </p>
 
@@ -864,180 +793,118 @@
         <ol class="process">
 
           <li>
-
             <div>
-
-              <strong>Discuss your requirements</strong>
-
-              <br>
-
-              Tell me about your customers and what
-              they need to do on your site.
-
+              <strong>Discuss Requirements</strong><br>
+              Share your business goals and the features
+              your website needs.
             </div>
-
           </li>
 
           <li>
-
             <div>
-
-              <strong>Plan the website</strong>
-
-              <br>
-
-              We agree on the pages, features and design
-              before development starts.
-
+              <strong>Plan the Website</strong><br>
+              Agree on the pages, design direction
+              and project scope.
             </div>
-
           </li>
 
           <li>
-
             <div>
-
-              <strong>Design and develop</strong>
-
-              <br>
-
-              I build the layouts and connect the forms,
-              dashboards or other features you need.
-
+              <strong>Design &amp; Develop</strong><br>
+              I build your website and integrate
+              the agreed features.
             </div>
-
           </li>
 
           <li>
-
             <div>
-
-              <strong>Test and launch</strong>
-
-              <br>
-
-              We review the site on mobile and desktop,
-              check the links and forms, then publish it.
-
+              <strong>Test &amp; Launch</strong><br>
+              Review the website on mobile and desktop
+              before publishing.
             </div>
-
           </li>
 
         </ol>
 
       </div>
-
     </section>
 
-    <!-- =========================================
-         TECHNOLOGY STACK
-    ========================================= -->
+    <!-- TECHNOLOGIES -->
 
     <section id="technology">
-
       <div class="container">
 
-        <p class="label">
+        <p class="section-label">
           03 / Technology
         </p>
 
         <h2>My Tech Stack</h2>
 
         <p>
-          I choose the tools based on what your website
-          needs to do and how you plan to maintain it.
+          I select technologies according to your
+          project's features and maintenance needs.
         </p>
 
         <div class="tags">
-
-          <span>REACT</span>
-
-          <span>JAVASCRIPT</span>
-
-          <span>PHP</span>
-
-          <span>MYSQL</span>
-
-          <span>VITE</span>
-
-          <span>HTML &amp; CSS</span>
-
+          <span class="tag tag-blue">REACT</span>
+          <span class="tag tag-pink">JAVASCRIPT</span>
+          <span class="tag tag-yellow">PHP</span>
+          <span class="tag tag-blue">MYSQL</span>
+          <span class="tag tag-pink">VITE</span>
+          <span class="tag tag-yellow">HTML &amp; CSS</span>
         </div>
 
-        <p>
-
-          <a class="text-link" href="/#skills">
-            Explore My Skills →
-          </a>
-
-        </p>
-
       </div>
-
     </section>
 
-    <!-- =========================================
-         SERVICE AREAS
-    ========================================= -->
+    <!-- SERVICE AREAS -->
 
     <section id="areas">
-
       <div class="container">
 
-        <p class="label">
+        <p class="section-label">
           04 / Service Areas
         </p>
 
         <h2>Serving Clients Across India</h2>
 
         <p>
-          I'm based in
-          <strong>Sribhumi (Karimganj), Assam</strong>
-          and work with clients throughout India.
-          We can plan your website, review designs and
-          prepare for launch entirely online.
+          Based in <strong>Sribhumi (Karimganj), Assam</strong>,
+          I provide website design and development services
+          to clients throughout India, including the
+          following regions.
         </p>
 
-        <ul class="areas">
-
-          <li>Sribhumi (Karimganj)</li>
-
-          <li>Silchar</li>
-
-          <li>Badarpur</li>
-
-          <li>Hailakandi</li>
-
-          <li>Hojai</li>
-
-          <li>Tripura</li>
-
-        </ul>
+        <div class="areas">
+          <span class="area">Sribhumi (Karimganj)</span>
+          <span class="area">Silchar</span>
+          <span class="area">Badarpur</span>
+          <span class="area">Hailakandi</span>
+          <span class="area">Hojai</span>
+          <span class="area">Tripura</span>
+          <span class="area">All India</span>
+        </div>
 
       </div>
-
     </section>
 
-    <!-- =========================================
-         CONTACT
-    ========================================= -->
+    <!-- CONTACT -->
 
     <section id="contact">
+      <div class="container">
 
-      <div class="container contact">
+        <div class="contact-box">
 
-        <p class="label">
-          05 / Contact
-        </p>
+          <p class="section-label">
+            05 / Contact
+          </p>
 
-        <h2>Let's Build Your Website</h2>
+          <h2>Let's Build Your Website</h2>
 
-        <p>
-          Tell me about your business, the features you
-          need and when you'd like to launch.
-        </p>
-
-        <div class="actions">
+          <p>
+            Tell me about your business, your location
+            and the website you want to build.
+          </p>
 
           <a
             class="button"
@@ -1046,37 +913,26 @@
             Email Me →
           </a>
 
-          <a
-            class="text-link"
-            href="mailto:contact@prantik.online"
-          >
+          <br>
+
+          <a class="email" href="mailto:contact@prantik.online">
             contact@prantik.online
           </a>
 
         </div>
 
       </div>
-
     </section>
 
   </main>
 
-  <!-- =========================================
-       FOOTER
-  ========================================= -->
+  <!-- FOOTER -->
 
   <footer>
-
-    <div class="container foot">
-
+    <div class="container footer-content">
       <span>© Dev with Prantik</span>
-
-      <a href="/">
-        Visit Portfolio →
-      </a>
-
+      <a href="/">Visit Portfolio →</a>
     </div>
-
   </footer>
 
 </body>
