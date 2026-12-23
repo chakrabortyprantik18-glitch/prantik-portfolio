@@ -8,14 +8,15 @@ function Hero() {
   });
 
   const handlePointerMove = (event) => {
-    const area = event.currentTarget;
-    const rect = area.getBoundingClientRect();
+    const rect = event.currentTarget.getBoundingClientRect();
 
     const mouseX = event.clientX - rect.left;
     const mouseY = event.clientY - rect.top;
 
     const centerX = rect.width / 2;
     const centerY = rect.height / 2;
+
+    if (!centerX || !centerY) return;
 
     const percentX = (mouseX - centerX) / centerX;
     const percentY = (mouseY - centerY) / centerY;
@@ -27,37 +28,29 @@ function Hero() {
   };
 
   const handlePointerLeave = () => {
-    setRotation({
-      x: 0,
-      y: 0,
-    });
+    setRotation({ x: 0, y: 0 });
   };
 
   return (
     <section id="home" className="hero-section">
 
-      {/* =========================================
-          FLOATING RETRO SYMBOLS
-      ========================================= */}
+      {/* Floating symbols */}
+      <div aria-hidden="true">
+        <div className="floating-symbol symbol-1">+</div>
+        <div className="floating-symbol symbol-2">?</div>
+        <div className="floating-symbol symbol-3">&lt;/&gt;</div>
+        <div className="floating-symbol symbol-4">@</div>
+        <div className="floating-symbol symbol-5">*</div>
+        <div className="floating-symbol symbol-6">#</div>
+        <div className="floating-symbol symbol-7">{"{}"}</div>
+        <div className="floating-symbol symbol-8">+</div>
+        <div className="floating-symbol symbol-9">&lt;&gt;</div>
+        <div className="floating-symbol symbol-10">//</div>
+        <div className="floating-symbol symbol-11">$</div>
+        <div className="floating-symbol symbol-12">?</div>
+      </div>
 
-      <div className="floating-symbol symbol-1">+</div>
-      <div className="floating-symbol symbol-2">?</div>
-      <div className="floating-symbol symbol-3">&lt;/&gt;</div>
-      <div className="floating-symbol symbol-4">@</div>
-      <div className="floating-symbol symbol-5">*</div>
-      <div className="floating-symbol symbol-6">#</div>
-      <div className="floating-symbol symbol-7">{"{}"}</div>
-      <div className="floating-symbol symbol-8">+</div>
-      <div className="floating-symbol symbol-9">&lt;&gt;</div>
-      <div className="floating-symbol symbol-10">//</div>
-      <div className="floating-symbol symbol-11">$</div>
-      <div className="floating-symbol symbol-12">?</div>
-
-
-      {/* =========================================
-          LEFT SIDE
-      ========================================= */}
-
+      {/* Hero content */}
       <div className="hero-content">
 
         <p className="hero-eyebrow">
@@ -79,10 +72,12 @@ function Hero() {
           CREATIVE PROBLEM SOLVER
         </p>
 
+        {/* Local SEO content */}
         <p className="hero-description">
-          I build modern websites, web applications and
-          creative digital experiences that turn ideas
-          into reality.
+          I'm a web developer and website designer serving
+          Karimganj (Sribhumi), Assam. I build modern, responsive
+          websites and custom web applications for businesses
+          using React, PHP, JavaScript and MySQL.
         </p>
 
         <div className="hero-buttons">
@@ -121,11 +116,7 @@ function Hero() {
 
       </div>
 
-
-      {/* =========================================
-          3D AREA
-      ========================================= */}
-
+      {/* 3D area */}
       <div
         className="hero-3d"
         onPointerMove={handlePointerMove}
@@ -165,7 +156,7 @@ function Hero() {
 
             <img
               src="/developer-avatar.png?v=2"
-              alt="Prantik - Web Developer"
+              alt="Prantik Chakrabarty - Web Developer"
               className="developer-image"
             />
 
