@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg
+  xmlns="http://www.w3.org/2000/svg"
+  version="1.2"
+  baseProfile="tiny-ps"
+  viewBox="0 0 256 256">
+
+  <title>Prantik</title>
+  <desc>Prantik software developer logo</desc>
+
+  <!-- Solid BIMI background -->
+  <circle cx="128" cy="128" r="128" fill="#05070d"/>
+
+  <!-- Stylized P -->
+  <path
+    fill="#ffffff"
+    d="M68 52
+       L177 52
+       L202 77
+       L202 128
+       L177 153
+       L123 153
+       L123 211
+       L88 239
+       L88 89
+       L68 89
+       Z
+
+       M123 89
+       L123 118
+       L170 118
+       L177 111
+       L177 96
+       L170 89
+       Z"/>
+
+  <!-- Cyan accent -->
+  <rect
+    x="54"
+    y="116"
+    width="31"
+    height="31"
+    fill="#20b8f2"/>
+
+</svg>
