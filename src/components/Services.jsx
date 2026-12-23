@@ -69,24 +69,25 @@ function Services() {
   return (
     <section id="services" className="services-section">
 
-      {/* =========================================
-          BACKGROUND
-      ========================================= */}
+      {/* BACKGROUND */}
 
-      <div className="services-grid-bg"></div>
+      <div className="services-grid-bg" aria-hidden="true"></div>
 
-      <div className="services-decoration services-decoration-1">
+      <div
+        className="services-decoration services-decoration-1"
+        aria-hidden="true"
+      >
         +
       </div>
 
-      <div className="services-decoration services-decoration-2">
+      <div
+        className="services-decoration services-decoration-2"
+        aria-hidden="true"
+      >
         {"{}"}
       </div>
 
-
-      {/* =========================================
-          HEADER
-      ========================================= */}
+      {/* HEADER */}
 
       <div className="services-header">
 
@@ -96,9 +97,7 @@ function Services() {
             WHAT I DO
           </span>
 
-          <h2>
-            SERVICES
-          </h2>
+          <h2>SERVICES</h2>
 
         </div>
 
@@ -118,10 +117,7 @@ function Services() {
 
       </div>
 
-
-      {/* =========================================
-          SERVICES LIST
-      ========================================= */}
+      {/* SERVICES LIST */}
 
       <div className="services-list">
 
@@ -137,24 +133,17 @@ function Services() {
               {service.number}
             </div>
 
-
             <div className="service-main">
 
-              <h3>
-                {service.title}
-              </h3>
+              <h3>{service.title}</h3>
 
-              <p>
-                {service.short}
-              </p>
+              <p>{service.short}</p>
 
             </div>
-
 
             <div className="service-tech">
               {service.technologies}
             </div>
-
 
             <button
               type="button"
@@ -164,6 +153,7 @@ function Services() {
                 setActiveService(service);
               }}
               aria-label={`View ${service.title}`}
+              aria-haspopup="dialog"
             >
               ↗
             </button>
@@ -174,10 +164,7 @@ function Services() {
 
       </div>
 
-
-      {/* =========================================
-          BOTTOM STATEMENT
-      ========================================= */}
+      {/* BOTTOM STATEMENT */}
 
       <div className="services-bottom">
 
@@ -185,26 +172,28 @@ function Services() {
 
         <div className="services-bottom-content">
 
-          <span>
-            HAVE AN IDEA?
-          </span>
+          <span>HAVE AN IDEA?</span>
 
-          <strong>
-            LET'S BUILD IT.
-          </strong>
+          <strong>LET'S BUILD IT.</strong>
 
           <a href="#contact">
             START A PROJECT →
+          </a>
+
+          {/* Local SEO page link */}
+
+          <a
+            href="/web-development-karimganj/"
+            className="services-local-link"
+          >
+            WEB DEVELOPMENT IN KARIMGANJ →
           </a>
 
         </div>
 
       </div>
 
-
-      {/* =========================================
-          SERVICE DETAIL MODAL
-      ========================================= */}
+      {/* SERVICE DETAIL MODAL */}
 
       {activeService && (
 
@@ -215,7 +204,15 @@ function Services() {
 
           <div
             className="service-modal"
+            role="dialog"
+            aria-modal="true"
+            aria-labelledby="service-modal-title"
             onClick={(event) => event.stopPropagation()}
+            onKeyDown={(event) => {
+              if (event.key === "Escape") {
+                setActiveService(null);
+              }
+            }}
           >
 
             <div className="service-modal-top">
@@ -235,33 +232,27 @@ function Services() {
 
             </div>
 
-
             <span className="service-modal-label">
               SERVICE
             </span>
 
-            <h3>
+            <h3 id="service-modal-title">
               {activeService.title}
             </h3>
-
 
             <p className="service-modal-description">
               {activeService.description}
             </p>
 
-
             <div className="service-modal-tech">
 
-              <span>
-                TECHNOLOGIES
-              </span>
+              <span>TECHNOLOGIES</span>
 
               <strong>
                 {activeService.technologies}
               </strong>
 
             </div>
-
 
             <a
               href="#contact"

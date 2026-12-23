@@ -28,29 +28,38 @@ function Hero() {
   };
 
   const handlePointerLeave = () => {
-    setRotation({ x: 0, y: 0 });
+    setRotation({
+      x: 0,
+      y: 0,
+    });
   };
 
   return (
     <section id="home" className="hero-section">
 
-      {/* Floating symbols */}
-      <div aria-hidden="true">
-        <div className="floating-symbol symbol-1">+</div>
-        <div className="floating-symbol symbol-2">?</div>
-        <div className="floating-symbol symbol-3">&lt;/&gt;</div>
-        <div className="floating-symbol symbol-4">@</div>
-        <div className="floating-symbol symbol-5">*</div>
-        <div className="floating-symbol symbol-6">#</div>
-        <div className="floating-symbol symbol-7">{"{}"}</div>
-        <div className="floating-symbol symbol-8">+</div>
-        <div className="floating-symbol symbol-9">&lt;&gt;</div>
-        <div className="floating-symbol symbol-10">//</div>
-        <div className="floating-symbol symbol-11">$</div>
-        <div className="floating-symbol symbol-12">?</div>
-      </div>
+      {/* FLOATING SYMBOLS */}
 
-      {/* Hero content */}
+      <div className="floating-symbol symbol-1" aria-hidden="true">+</div>
+      <div className="floating-symbol symbol-2" aria-hidden="true">?</div>
+      <div className="floating-symbol symbol-3" aria-hidden="true">
+        &lt;/&gt;
+      </div>
+      <div className="floating-symbol symbol-4" aria-hidden="true">@</div>
+      <div className="floating-symbol symbol-5" aria-hidden="true">*</div>
+      <div className="floating-symbol symbol-6" aria-hidden="true">#</div>
+      <div className="floating-symbol symbol-7" aria-hidden="true">
+        {"{}"}
+      </div>
+      <div className="floating-symbol symbol-8" aria-hidden="true">+</div>
+      <div className="floating-symbol symbol-9" aria-hidden="true">
+        &lt;&gt;
+      </div>
+      <div className="floating-symbol symbol-10" aria-hidden="true">//</div>
+      <div className="floating-symbol symbol-11" aria-hidden="true">$</div>
+      <div className="floating-symbol symbol-12" aria-hidden="true">?</div>
+
+      {/* HERO CONTENT */}
+
       <div className="hero-content">
 
         <p className="hero-eyebrow">
@@ -60,7 +69,6 @@ function Hero() {
         <h1>
           PRANTIK
           <br />
-
           <span className="hero-name-blue">
             CHAKRABARTY
           </span>
@@ -72,13 +80,17 @@ function Hero() {
           CREATIVE PROBLEM SOLVER
         </p>
 
-        {/* Local SEO content */}
+        {/* LOCAL SEO DESCRIPTION */}
+
         <p className="hero-description">
           I'm a web developer and website designer serving
-          Karimganj (Sribhumi), Assam. I build modern, responsive
-          websites and custom web applications for businesses
-          using React, PHP, JavaScript and MySQL.
+          Karimganj (Sribhumi), Silchar, Badarpur, Hailakandi,
+          Hojai and Tripura. I build modern websites and custom
+          web applications using React, PHP, JavaScript
+          and MySQL.
         </p>
+
+        {/* ACTION BUTTONS */}
 
         <div className="hero-buttons">
 
@@ -98,6 +110,8 @@ function Hero() {
 
         </div>
 
+        {/* HERO TAGS */}
+
         <div className="hero-tags">
 
           <span className="tag-pink">
@@ -116,7 +130,8 @@ function Hero() {
 
       </div>
 
-      {/* 3D area */}
+      {/* 3D DEVELOPER CARD */}
+
       <div
         className="hero-3d"
         onPointerMove={handlePointerMove}
